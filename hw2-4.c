@@ -41,4 +41,3 @@ struct Date recent(struct Date first, struct Date second) {
     }
 
 }
-
